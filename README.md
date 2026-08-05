@@ -1,6 +1,6 @@
 # Cookouts Menu Price
 
-Cookouts Menu Price is a helpful food guide website where users can find Cookout menu prices, calories, nutrition facts, hours, locations, trays, combos, drinks, and restaurant food guides in one place.
+From char-grilled burgers to 40+ creamy hand-spun shakes 🍔🥤 Get the full Cook Out menu with prices, calories, hours, and locations, all in one place.
 
 Visit our website: [Cookouts Menu Price](https://cookoutsmenuprice.com/)
 
